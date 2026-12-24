@@ -33,9 +33,9 @@ jobs:
       - name: Create Release Pull Request
         uses: changesets/action@v2
         with:
-          version: npm run version-packages
-          publish: npm run sync-version && npm run release && npx jsr publish
-          commit: "chore: release packages"
-          title: "chore: release packages"
+          version-script: npm run version-packages
+          publish-script: npm run sync-version && npm run release && npx jsr publish
+          commit-message: "chore: release packages"
+          pr-title: "chore: release packages"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
