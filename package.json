@@ -49,7 +49,7 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "changeset": "changeset",
-    "version-packages": "changeset version",
+    "version-packages": "changeset version && npm run sync-version",
     "sync-version": "tsx scripts/sync-version.ts",
     "release": "npm run build && npm run sync-version && changeset publish",
     "release:ci": "npm run sync-version && npm run release && npx jsr publish --allow-slow-types",
