@@ -1,5 +1,11 @@
 # @thebestdev/md-to-docx
 
+## 1.2.3
+
+### Patch Changes
+
+- [`01efccb`](https://github.com/notthebestdev/markdown-to-docx/commit/01efccb3b6ec2bb7f92580acb411ecbec0c9d3c1) Thanks [@notthebestdev](https://github.com/notthebestdev)! - Improve JSR package quality: publish the README and LICENSE, add module and symbol documentation, and point the JavaScript entrypoint at its generated type declarations so JSR can generate docs and type-check without slow types.
+
 ## 1.2.2
 
 ### Patch Changes
