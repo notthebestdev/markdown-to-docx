@@ -12,6 +12,9 @@ const commonConfig: BuildOptions = {
   },
 };
 
+const selfTypesBanner =
+  '/* @ts-self-types="./index.d.ts" */\n' + commonConfig.banner!.js;
+
 buildSync({
   entryPoints: ["src/app.ts"],
   outfile: "dist/app.js",
@@ -22,4 +25,5 @@ buildSync({
   entryPoints: ["src/index.ts"],
   outfile: "dist/index.js",
   ...commonConfig,
+  banner: { js: selfTypesBanner },
 });

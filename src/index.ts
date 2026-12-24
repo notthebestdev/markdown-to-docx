@@ -1,3 +1,16 @@
+/**
+ * Transform Markdown into Word (.docx) documents.
+ *
+ * @example
+ * ```ts
+ * import { convertMarkdownToDocxBuffer } from "@thebestdev/md-to-docx";
+ *
+ * const buffer = await convertMarkdownToDocxBuffer("# Hello");
+ * ```
+ *
+ * @module
+ */
+
 import path from "path";
 import fs from "fs";
 import {
@@ -8,6 +21,9 @@ import { processSingleFile } from "./core/processor.js";
 
 export { convertMarkdownToDocx, convertMarkdownToDocxBuffer };
 
+/**
+ * Result of converting a Markdown file to a .docx file.
+ */
 export type ConvertFileResult = {
   /**
    * The path to the generated .docx file

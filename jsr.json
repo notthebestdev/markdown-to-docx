@@ -7,7 +7,9 @@
     "include": [
       "dist/index.js",
       "dist/index.d.ts",
-      "dist/core/converter.d.ts"
+      "dist/core/converter.d.ts",
+      "README.md",
+      "LICENSE"
     ]
   }
 }

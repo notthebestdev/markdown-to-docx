@@ -2,6 +2,11 @@ import fs from "fs";
 import { marked } from "marked";
 import { asBlob } from "html-docx-js-typescript";
 
+/**
+ * Converts Markdown content to a .docx file buffer.
+ * @param mdContent The Markdown content to convert
+ * @returns A Buffer containing the generated .docx file
+ */
 export async function convertMarkdownToDocxBuffer(
   mdContent: string,
 ): Promise<Buffer> {
@@ -31,6 +36,11 @@ export async function convertMarkdownToDocxBuffer(
   return buffer;
 }
 
+/**
+ * Converts Markdown content to a .docx file on disk.
+ * @param mdContent The Markdown content to convert
+ * @param outputPath The path where the generated .docx file should be saved
+ */
 export async function convertMarkdownToDocx(
   mdContent: string,
   outputPath: string,
