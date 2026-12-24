@@ -2,5 +2,12 @@
   "name": "@thebestdev/md-to-docx",
   "version": "1.2.1",
   "license": "MIT",
-  "exports": "./dist/index.js"
+  "exports": "./dist/index.js",
+  "publish": {
+    "include": [
+      "dist/index.js",
+      "dist/index.d.ts",
+      "dist/core/converter.d.ts"
+    ]
+  }
 }
