@@ -1,5 +1,11 @@
 # @thebestdev/md-to-docx
 
+## 1.2.2
+
+### Patch Changes
+
+- [`2cd4cc4`](https://github.com/notthebestdev/markdown-to-docx/commit/2cd4cc47705bf9a78339b9edd4bc83b11d2c5743) Thanks [@notthebestdev](https://github.com/notthebestdev)! - Slim down the published package: runtime dependencies are bundled into `dist` instead of being installed by consumers, and source maps are no longer published. Also pin TypeScript to a `typescript-eslint`-compatible version so `npm install` resolves cleanly.
+
 ## 1.2.1
 
 ### Patch Changes
