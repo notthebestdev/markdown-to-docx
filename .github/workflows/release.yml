@@ -34,7 +34,7 @@ jobs:
         uses: changesets/action@v2
         with:
           version-script: npm run version-packages
-          publish-script: npm run sync-version && npm run release && npx jsr publish
+          publish-script: npm run release:ci
           commit-message: "chore: release packages"
           pr-title: "chore: release packages"
         env:
