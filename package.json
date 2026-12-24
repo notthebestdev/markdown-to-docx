@@ -59,18 +59,6 @@
     "prepack": "npm run build",
     "prepare": "husky"
   },
-  "dependencies": {
-    "chokidar": "^6.0.0",
-    "html-docx-js-typescript": "^0.1.5",
-    "marked": "^18.0.0",
-    "nanospinner": "^1.2.2",
-    "picocolors": "^1.1.1",
-    "pretty-ms": "^10.0.0",
-    "prompts": "^2.4.2",
-    "tinyclip": "^1.0.1",
-    "tinyglobby": "^0.2.16",
-    "yargs": "^18.0.0"
-  },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.0",
@@ -78,14 +66,24 @@
     "@types/node": "^26.0.1",
     "@types/prompts": "^2.4.9",
     "@types/yargs": "^17.0.35",
+    "chokidar": "^6.0.0",
     "esbuild": "^0.28.0",
     "eslint": "^10.2.0",
     "globals": "^17.5.0",
+    "html-docx-js-typescript": "^0.1.5",
     "husky": "^9.1.7",
     "jiti": "^2.6.1",
+    "marked": "^18.0.0",
+    "nanospinner": "^1.2.2",
+    "picocolors": "^1.1.1",
     "prettier": "^3.8.2",
+    "pretty-ms": "^10.0.0",
+    "prompts": "^2.4.2",
+    "tinyclip": "^1.0.1",
+    "tinyglobby": "^0.2.16",
     "tsx": "^4.21.0",
-    "typescript": "^7.0.2",
-    "typescript-eslint": "^8.58.2"
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.58.2",
+    "yargs": "^18.0.0"
   }
 }

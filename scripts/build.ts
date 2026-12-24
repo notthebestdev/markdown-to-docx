@@ -3,7 +3,7 @@ import { buildSync, type BuildOptions } from "esbuild";
 const commonConfig: BuildOptions = {
   bundle: true,
   minify: true,
-  sourcemap: true,
+  sourcemap: false,
   target: "esnext",
   platform: "node",
   format: "esm",
